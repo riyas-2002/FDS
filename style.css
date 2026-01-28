@@ -1,0 +1,32 @@
+body{
+    margin: 20px;
+    background-color:#131C20;
+    font-family:  system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #00D18B;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+}
+.avathar{
+    border-radius: 30px;
+    
+}
+.title {
+    color: #00D18B;
+    
+}
+.wai{
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.wai-content{
+    width: auto;
+    height: auto;
+    padding-left: 15px;
+    color: white;
+    
+}
